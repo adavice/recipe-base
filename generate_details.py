@@ -436,6 +436,11 @@ def instructions(item, names):
     raise ValueError(f"Unknown category {category}")
 
 
+def sentence_spacing(text):
+    """Use the two-space sentence separator expected by the recipe list UI."""
+    return re.sub(r"(?<=[.!?]) +(?=[A-Z])", "  ", text)
+
+
 def build(item):
     ingredients, names = build_ingredients(item)
     recipe_id = item["RecipeID"]
@@ -480,7 +485,7 @@ def build(item):
                    "PremiumExpiryDate": None, "MemberSince": "2026-11-27T00:00:00.000Z",
                    "IsUsingRecurly": False, "FirstName": "Recipe", "LastName": "Base"},
         "Ingredients": records, "Steps": None,
-        "Instructions": instructions(item, names),
+        "Instructions": sentence_spacing(instructions(item, names)),
         "YieldNumber": float(item["Servings"]), "YieldUnit": "Serving",
         "TotalMinutes": total, "ActiveMinutes": active,
         "NutritionInfo": nutrition, "IsPrivate": False,
@@ -499,7 +504,7 @@ def build(item):
     existing = ROOT / "data/recipes" / f"{recipe_id}.json"
     if existing.is_file():
         previous = json.loads(existing.read_text(encoding="utf-8"))
-        for field in ("ImageURL", "PhotoUrl", "MaxImageSquare", "ImageSquares"):
+        for field in ("ImageURL", "PhotoUrl", "MaxImageSquare", "ImageSquares", "NutritionInfo"):
             detail[field] = previous.get(field, detail[field])
     return detail
 

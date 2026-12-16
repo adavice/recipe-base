@@ -1,0 +1,805 @@
+{
+  "all-purpose flour": {
+    "FdcId": 169761,
+    "Food": "Wheat flour, white, all-purpose, unenriched"
+  },
+  "almonds": {
+    "FdcId": 170567,
+    "Food": "Nuts, almonds"
+  },
+  "apple": {
+    "FdcId": 171688,
+    "Food": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+  },
+  "apricot": {
+    "FdcId": 171697,
+    "Food": "Apricots, raw"
+  },
+  "arborio rice": {
+    "FdcId": 168877,
+    "Food": "Rice, white, long-grain, regular, raw, enriched",
+    "Proxy": "dry white rice"
+  },
+  "artichoke": {
+    "FdcId": 169205,
+    "Food": "Artichokes, (globe or french), raw"
+  },
+  "arugula": {
+    "FdcId": 169387,
+    "Food": "Arugula, raw"
+  },
+  "asparagus": {
+    "FdcId": 168389,
+    "Food": "Asparagus, raw"
+  },
+  "avocado": {
+    "FdcId": 171706,
+    "Food": "Avocados, raw, California"
+  },
+  "bagels": {
+    "FdcId": 167533,
+    "Food": "Bagels, wheat"
+  },
+  "baking powder": {
+    "FdcId": 172803,
+    "Food": "Leavening agents, baking powder, double-acting, sodium aluminum sulfate"
+  },
+  "balsamic vinegar": {
+    "FdcId": 172241,
+    "Food": "Vinegar, balsamic"
+  },
+  "banana": {
+    "FdcId": 173944,
+    "Food": "Bananas, raw"
+  },
+  "barley": {
+    "FdcId": 170284,
+    "Food": "Barley, pearled, raw"
+  },
+  "basil": {
+    "FdcId": 172232,
+    "Food": "Basil, fresh"
+  },
+  "beef": {
+    "FdcId": 171796,
+    "Food": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)"
+  },
+  "beets": {
+    "FdcId": 169145,
+    "Food": "Beets, raw"
+  },
+  "black beans": {
+    "FdcId": 175238,
+    "Food": "Beans, black, mature seeds, canned, low sodium"
+  },
+  "black pepper": {
+    "FdcId": 170931,
+    "Food": "Spices, pepper, black"
+  },
+  "blackberry": {
+    "FdcId": 173946,
+    "Food": "Blackberries, raw"
+  },
+  "blueberry": {
+    "FdcId": 171711,
+    "Food": "Blueberries, raw"
+  },
+  "bok choy": {
+    "FdcId": 170390,
+    "Food": "Cabbage, chinese (pak-choi), raw"
+  },
+  "bread": {
+    "FdcId": 174924,
+    "Food": "Bread, white, commercially prepared (includes soft bread crumbs)"
+  },
+  "breadcrumbs": {
+    "FdcId": 174924,
+    "Food": "Bread, white, commercially prepared (includes soft bread crumbs)"
+  },
+  "broccoli": {
+    "FdcId": 170379,
+    "Food": "Broccoli, raw"
+  },
+  "brussels sprouts": {
+    "FdcId": 170383,
+    "Food": "Brussels sprouts, raw"
+  },
+  "buckwheat": {
+    "FdcId": 170286,
+    "Food": "Buckwheat"
+  },
+  "bulgur": {
+    "FdcId": 170688,
+    "Food": "Bulgur, dry"
+  },
+  "burrata": {
+    "FdcId": 170845,
+    "Food": "Cheese, mozzarella, whole milk",
+    "Proxy": "whole-milk mozzarella"
+  },
+  "butter": {
+    "FdcId": 173430,
+    "Food": "Butter, without salt"
+  },
+  "butter beans": {
+    "FdcId": 174253,
+    "Food": "Lima beans, large, mature seeds, cooked, boiled, without salt",
+    "Proxy": "cooked lima beans"
+  },
+  "butternut squash": {
+    "FdcId": 169295,
+    "Food": "Squash, winter, butternut, raw"
+  },
+  "cabbage": {
+    "FdcId": 169975,
+    "Food": "Cabbage, raw"
+  },
+  "calamari": {
+    "FdcId": 174223,
+    "Food": "Mollusks, squid, mixed species, raw"
+  },
+  "cannellini": {
+    "FdcId": 175204,
+    "Food": "Beans, white, mature seeds, canned",
+    "Proxy": "canned white beans"
+  },
+  "caraway": {
+    "FdcId": 170918,
+    "Food": "Spices, caraway seed"
+  },
+  "cardamom": {
+    "FdcId": 170919,
+    "Food": "Spices, cardamom"
+  },
+  "carrots": {
+    "FdcId": 170393,
+    "Food": "Carrots, raw"
+  },
+  "cauliflower": {
+    "FdcId": 169986,
+    "Food": "Cauliflower, raw"
+  },
+  "chai": {
+    "FdcId": 173227,
+    "Food": "Beverages, tea, black, brewed, prepared with tap water",
+    "Proxy": "brewed black tea"
+  },
+  "cheddar": {
+    "FdcId": 173414,
+    "Food": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+  },
+  "cherry": {
+    "FdcId": 171719,
+    "Food": "Cherries, sweet, raw"
+  },
+  "chia": {
+    "FdcId": 170554,
+    "Food": "Seeds, chia seeds, dried"
+  },
+  "chicken": {
+    "FdcId": 171077,
+    "Food": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw"
+  },
+  "chickpeas": {
+    "FdcId": 173757,
+    "Food": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt"
+  },
+  "chili": {
+    "FdcId": 170106,
+    "Food": "Peppers, hot chili, red, raw"
+  },
+  "chives": {
+    "FdcId": 169994,
+    "Food": "Chives, raw"
+  },
+  "chocolate": {
+    "FdcId": 170271,
+    "Food": "Chocolate, dark, 45- 59% cacao solids"
+  },
+  "cinnamon": {
+    "FdcId": 171320,
+    "Food": "Spices, cinnamon, ground"
+  },
+  "cocoa": {
+    "FdcId": 169593,
+    "Food": "Cocoa, dry powder, unsweetened"
+  },
+  "coconut": {
+    "FdcId": 170173,
+    "Food": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+    "AlternateForSomeTitles": {
+      "FdcId": 170170,
+      "Food": "Nuts, coconut meat, dried (desiccated), not sweetened",
+      "Titles": [
+        "Cocoa Coconut Energy Balls",
+        "Coconut Lime Banana Bread",
+        "Coconut Mango Banana Bread",
+        "Roasted Pineapple Coconut Sundaes",
+        "Strawberry Coconut Crumble",
+        "Toasted Coconut Hot Chocolate"
+      ]
+    }
+  },
+  "cod": {
+    "FdcId": 171955,
+    "Food": "Fish, cod, Atlantic, raw"
+  },
+  "coffee": {
+    "FdcId": 171890,
+    "Food": "Beverages, coffee, brewed, prepared with tap water"
+  },
+  "cold water": {
+    "FdcId": 173183,
+    "Food": "Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG (Gerolsteiner), naturally sparkling, mineral bottled water"
+  },
+  "corn": {
+    "FdcId": 169998,
+    "Food": "Corn, sweet, yellow, raw"
+  },
+  "cornmeal": {
+    "FdcId": 168870,
+    "Food": "Cornmeal, yellow, self-rising, degermed, enriched"
+  },
+  "cottage cheese": {
+    "FdcId": 172179,
+    "Food": "Cheese, cottage, creamed, large or small curd"
+  },
+  "couscous": {
+    "FdcId": 169699,
+    "Food": "Couscous, dry"
+  },
+  "cranberry": {
+    "FdcId": 171723,
+    "Food": "Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)"
+  },
+  "cream": {
+    "FdcId": 170859,
+    "Food": "Cream, fluid, heavy whipping"
+  },
+  "cream cheese": {
+    "FdcId": 173418,
+    "Food": "Cheese, cream"
+  },
+  "cucumber": {
+    "FdcId": 168409,
+    "Food": "Cucumber, with peel, raw"
+  },
+  "cumin": {
+    "FdcId": 170923,
+    "Food": "Spices, cumin seed"
+  },
+  "dates": {
+    "FdcId": 168191,
+    "Food": "Dates, medjool"
+  },
+  "dill": {
+    "FdcId": 172233,
+    "Food": "Dill weed, fresh"
+  },
+  "dry yeast": {
+    "FdcId": 175043,
+    "Food": "Leavening agents, yeast, baker's, active dry"
+  },
+  "edamame": {
+    "FdcId": 168410,
+    "Food": "Edamame, frozen, unprepared"
+  },
+  "eggplant": {
+    "FdcId": 169228,
+    "Food": "Eggplant, raw"
+  },
+  "eggs": {
+    "FdcId": 171287,
+    "Food": "Egg, whole, raw, fresh"
+  },
+  "farro": {
+    "FdcId": 169745,
+    "Food": "Spelt, uncooked",
+    "Proxy": "dry spelt"
+  },
+  "fennel": {
+    "FdcId": 169385,
+    "Food": "Fennel, bulb, raw"
+  },
+  "feta": {
+    "FdcId": 173420,
+    "Food": "Cheese, feta"
+  },
+  "fig": {
+    "FdcId": 173021,
+    "Food": "Figs, raw"
+  },
+  "fish": {
+    "FdcId": 171955,
+    "Food": "Fish, cod, Atlantic, raw",
+    "Proxy": "raw cod"
+  },
+  "garlic": {
+    "FdcId": 169230,
+    "Food": "Garlic, raw"
+  },
+  "ginger": {
+    "FdcId": 169231,
+    "Food": "Ginger root, raw"
+  },
+  "gnocchi": {
+    "FdcId": 168928,
+    "Food": "Pasta, cooked, unenriched, without added salt",
+    "Proxy": "cooked pasta"
+  },
+  "goat cheese": {
+    "FdcId": 173435,
+    "Food": "Cheese, goat, soft type"
+  },
+  "gochujang": {
+    "FdcId": 171186,
+    "Food": "Sauce, hot chile, sriracha",
+    "Proxy": "sriracha sauce"
+  },
+  "granola": {
+    "FdcId": 171646,
+    "Food": "Cereals ready-to-eat, granola, homemade"
+  },
+  "granola clusters": {
+    "FdcId": 171646,
+    "Food": "Cereals ready-to-eat, granola, homemade",
+    "Proxy": "granola cereal"
+  },
+  "grapefruit": {
+    "FdcId": 173033,
+    "Food": "Grapefruit, raw, pink and red and white, all areas"
+  },
+  "green beans": {
+    "FdcId": 169961,
+    "Food": "Beans, snap, green, raw"
+  },
+  "halloumi": {
+    "FdcId": 173414,
+    "Food": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+    "Proxy": "cheddar cheese"
+  },
+  "harissa": {
+    "FdcId": 171604,
+    "Food": "Sauce, peppers, hot, chili, mature red, canned",
+    "Proxy": "hot chili pepper sauce"
+  },
+  "hazelnut": {
+    "FdcId": 170581,
+    "Food": "Nuts, hazelnuts or filberts"
+  },
+  "hibiscus": {
+    "FdcId": 171946,
+    "Food": "Beverages, tea, hibiscus, brewed"
+  },
+  "honey": {
+    "FdcId": 169640,
+    "Food": "Honey"
+  },
+  "kale": {
+    "FdcId": 168421,
+    "Food": "Kale, raw"
+  },
+  "kefir": {
+    "FdcId": 170904,
+    "Food": "Kefir, lowfat, plain, LIFEWAY"
+  },
+  "lasagna": {
+    "FdcId": 168927,
+    "Food": "Pasta, dry, unenriched",
+    "Proxy": "dry pasta"
+  },
+  "lavender": {
+    "FdcId": 173227,
+    "Food": "Beverages, tea, black, brewed, prepared with tap water",
+    "Proxy": "brewed tea"
+  },
+  "leek": {
+    "FdcId": 169246,
+    "Food": "Leeks, (bulb and lower leaf-portion), raw"
+  },
+  "lemon": {
+    "FdcId": 167746,
+    "Food": "Lemons, raw, without peel"
+  },
+  "lemon juice": {
+    "FdcId": 167747,
+    "Food": "Lemon juice, raw"
+  },
+  "lemongrass": {
+    "FdcId": 168573,
+    "Food": "Lemon grass (citronella), raw"
+  },
+  "lentils": {
+    "FdcId": 172421,
+    "Food": "Lentils, mature seeds, cooked, boiled, without salt"
+  },
+  "lettuce": {
+    "FdcId": 169247,
+    "Food": "Lettuce, cos or romaine, raw"
+  },
+  "lime": {
+    "FdcId": 168155,
+    "Food": "Limes, raw"
+  },
+  "linguine": {
+    "FdcId": 168927,
+    "Food": "Pasta, dry, unenriched",
+    "Proxy": "dry pasta"
+  },
+  "mango": {
+    "FdcId": 169910,
+    "Food": "Mangos, raw"
+  },
+  "maple syrup": {
+    "FdcId": 170276,
+    "Food": "Syrup, maple, Canadian"
+  },
+  "milk": {
+    "FdcId": 171265,
+    "Food": "Milk, whole, 3.25% milkfat, with added vitamin D"
+  },
+  "mint": {
+    "FdcId": 173474,
+    "Food": "Peppermint, fresh"
+  },
+  "miso": {
+    "FdcId": 172442,
+    "Food": "Miso"
+  },
+  "mozzarella": {
+    "FdcId": 170845,
+    "Food": "Cheese, mozzarella, whole milk"
+  },
+  "mushrooms": {
+    "FdcId": 169251,
+    "Food": "Mushrooms, white, raw"
+  },
+  "nectarine": {
+    "FdcId": 169914,
+    "Food": "Nectarines, raw"
+  },
+  "noodles": {
+    "FdcId": 169731,
+    "Food": "Noodles, egg, dry, enriched"
+  },
+  "oats": {
+    "FdcId": 173904,
+    "Food": "Cereals, oats, regular and quick, not fortified, dry"
+  },
+  "olive": {
+    "FdcId": 169094,
+    "Food": "Olives, ripe, canned (small-extra large)"
+  },
+  "olive oil": {
+    "FdcId": 171413,
+    "Food": "Oil, olive, salad or cooking"
+  },
+  "onion": {
+    "FdcId": 170000,
+    "Food": "Onions, raw"
+  },
+  "orange": {
+    "FdcId": 169097,
+    "Food": "Oranges, raw, all commercial varieties"
+  },
+  "orzo": {
+    "FdcId": 168927,
+    "Food": "Pasta, dry, unenriched",
+    "Proxy": "dry pasta"
+  },
+  "paprika": {
+    "FdcId": 171329,
+    "Food": "Spices, paprika"
+  },
+  "parmesan": {
+    "FdcId": 170848,
+    "Food": "Cheese, parmesan, hard"
+  },
+  "parsley": {
+    "FdcId": 170416,
+    "Food": "Parsley, fresh"
+  },
+  "parsnips": {
+    "FdcId": 170417,
+    "Food": "Parsnips, raw"
+  },
+  "pasta": {
+    "FdcId": 168927,
+    "Food": "Pasta, dry, unenriched"
+  },
+  "peach": {
+    "FdcId": 169928,
+    "Food": "Peaches, yellow, raw"
+  },
+  "peanut": {
+    "FdcId": 172430,
+    "Food": "Peanuts, all types, raw"
+  },
+  "peanut butter": {
+    "FdcId": 172470,
+    "Food": "Peanut butter, smooth style, without salt"
+  },
+  "pear": {
+    "FdcId": 169118,
+    "Food": "Pears, raw"
+  },
+  "peas": {
+    "FdcId": 170419,
+    "Food": "Peas, green, raw"
+  },
+  "pecan": {
+    "FdcId": 170182,
+    "Food": "Nuts, pecans"
+  },
+  "penne": {
+    "FdcId": 168927,
+    "Food": "Pasta, dry, unenriched",
+    "Proxy": "dry pasta"
+  },
+  "pepper": {
+    "FdcId": 170108,
+    "Food": "Peppers, sweet, red, raw"
+  },
+  "pesto": {
+    "FdcId": 171579,
+    "Food": "Sauce, pesto, ready-to-serve, refrigerated"
+  },
+  "phyllo": {
+    "FdcId": 172791,
+    "Food": "Phyllo dough"
+  },
+  "pineapple": {
+    "FdcId": 169124,
+    "Food": "Pineapple, raw, all varieties"
+  },
+  "pistachio": {
+    "FdcId": 170184,
+    "Food": "Nuts, pistachio nuts, raw"
+  },
+  "pita": {
+    "FdcId": 172816,
+    "Food": "Bread, pita, white, unenriched"
+  },
+  "plum": {
+    "FdcId": 169949,
+    "Food": "Plums, raw"
+  },
+  "polenta": {
+    "FdcId": 171672,
+    "Food": "Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt",
+    "Proxy": "cooked cornmeal"
+  },
+  "pomegranate": {
+    "FdcId": 169134,
+    "Food": "Pomegranates, raw"
+  },
+  "poppy seed": {
+    "FdcId": 171330,
+    "Food": "Spices, poppy seed"
+  },
+  "potatoes": {
+    "FdcId": 170026,
+    "Food": "Potatoes, flesh and skin, raw"
+  },
+  "pumpkin": {
+    "FdcId": 168448,
+    "Food": "Pumpkin, raw"
+  },
+  "pumpkin seed": {
+    "FdcId": 170556,
+    "Food": "Seeds, pumpkin and squash seed kernels, dried"
+  },
+  "quinoa": {
+    "FdcId": 168874,
+    "Food": "Quinoa, uncooked"
+  },
+  "radish": {
+    "FdcId": 169276,
+    "Food": "Radishes, raw"
+  },
+  "raspberry": {
+    "FdcId": 167755,
+    "Food": "Raspberries, raw"
+  },
+  "ravioli": {
+    "FdcId": 173328,
+    "Food": "Ravioli, cheese-filled, canned"
+  },
+  "red pepper": {
+    "FdcId": 170108,
+    "Food": "Peppers, sweet, red, raw"
+  },
+  "rice": {
+    "FdcId": 168877,
+    "Food": "Rice, white, long-grain, regular, raw, enriched"
+  },
+  "rice cakes": {
+    "FdcId": 167967,
+    "Food": "Snacks, rice cakes, brown rice, buckwheat"
+  },
+  "ricotta": {
+    "FdcId": 170851,
+    "Food": "Cheese, ricotta, whole milk"
+  },
+  "rooibos": {
+    "FdcId": 173227,
+    "Food": "Beverages, tea, black, brewed, prepared with tap water",
+    "Proxy": "brewed tea"
+  },
+  "rosemary": {
+    "FdcId": 173473,
+    "Food": "Rosemary, fresh"
+  },
+  "rye": {
+    "FdcId": 168884,
+    "Food": "Rye grain"
+  },
+  "rye flour": {
+    "FdcId": 168886,
+    "Food": "Rye flour, medium"
+  },
+  "sage": {
+    "FdcId": 170935,
+    "Food": "Spices, sage, ground"
+  },
+  "salmon": {
+    "FdcId": 175167,
+    "Food": "Fish, salmon, Atlantic, farmed, raw"
+  },
+  "salt": {
+    "FdcId": 173468,
+    "Food": "Salt, table"
+  },
+  "sausage": {
+    "FdcId": 172952,
+    "Food": "Sausage, Italian, sweet, links"
+  },
+  "scallion": {
+    "FdcId": 170005,
+    "Food": "Onions, spring or scallions (includes tops and bulb), raw"
+  },
+  "sesame": {
+    "FdcId": 170150,
+    "Food": "Seeds, sesame seeds, whole, dried"
+  },
+  "sesame oil": {
+    "FdcId": 171016,
+    "Food": "Oil, sesame, salad or cooking"
+  },
+  "shrimp": {
+    "FdcId": 175179,
+    "Food": "Crustaceans, shrimp, raw"
+  },
+  "soba": {
+    "FdcId": 168906,
+    "Food": "Noodles, japanese, soba, dry"
+  },
+  "soy sauce": {
+    "FdcId": 174277,
+    "Food": "Soy sauce made from soy and wheat (shoyu)"
+  },
+  "sparkling water": {
+    "FdcId": 173183,
+    "Food": "Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG (Gerolsteiner), naturally sparkling, mineral bottled water"
+  },
+  "spinach": {
+    "FdcId": 168462,
+    "Food": "Spinach, raw"
+  },
+  "spinach artichoke": {
+    "FdcId": 168462,
+    "Food": "Spinach, raw",
+    "Proxy": "raw spinach"
+  },
+  "strawberry": {
+    "FdcId": 167762,
+    "Food": "Strawberries, raw"
+  },
+  "sugar": {
+    "FdcId": 169655,
+    "Food": "Sugars, granulated"
+  },
+  "sweet potato": {
+    "FdcId": 168482,
+    "Food": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+  },
+  "sweet potatoes": {
+    "FdcId": 168482,
+    "Food": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+  },
+  "tahini": {
+    "FdcId": 168604,
+    "Food": "Seeds, sesame butter, tahini, type of kernels unspecified"
+  },
+  "tea": {
+    "FdcId": 173227,
+    "Food": "Beverages, tea, black, brewed, prepared with tap water"
+  },
+  "tempeh": {
+    "FdcId": 174272,
+    "Food": "Tempeh"
+  },
+  "thyme": {
+    "FdcId": 173470,
+    "Food": "Thyme, fresh"
+  },
+  "tofu": {
+    "FdcId": 172475,
+    "Food": "Tofu, raw, firm, prepared with calcium sulfate"
+  },
+  "tomatoes": {
+    "FdcId": 170457,
+    "Food": "Tomatoes, red, ripe, raw, year round average"
+  },
+  "tortilla": {
+    "FdcId": 167535,
+    "Food": "Tortillas, ready-to-bake or -fry, flour, shelf stable"
+  },
+  "tuna": {
+    "FdcId": 173709,
+    "Food": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)"
+  },
+  "turkey": {
+    "FdcId": 171505,
+    "Food": "Turkey, Ground, raw"
+  },
+  "turmeric": {
+    "FdcId": 172231,
+    "Food": "Spices, turmeric, ground"
+  },
+  "udon": {
+    "FdcId": 168919,
+    "Food": "Noodles, egg, cooked, enriched, with added salt",
+    "Proxy": "cooked egg noodles"
+  },
+  "vanilla": {
+    "FdcId": 173471,
+    "Food": "Vanilla extract"
+  },
+  "vegetable broth": {
+    "FdcId": 171583,
+    "Food": "Soup, vegetable broth, ready to serve"
+  },
+  "walnuts": {
+    "FdcId": 170187,
+    "Food": "Nuts, walnuts, english"
+  },
+  "warm water": {
+    "FdcId": 173183,
+    "Food": "Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG (Gerolsteiner), naturally sparkling, mineral bottled water"
+  },
+  "watermelon": {
+    "FdcId": 167765,
+    "Food": "Watermelon, raw"
+  },
+  "white beans": {
+    "FdcId": 175204,
+    "Food": "Beans, white, mature seeds, canned"
+  },
+  "white fish": {
+    "FdcId": 171955,
+    "Food": "Fish, cod, Atlantic, raw",
+    "Proxy": "raw cod"
+  },
+  "whole wheat flour": {
+    "FdcId": 168893,
+    "Food": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+  },
+  "whole-grain bread": {
+    "FdcId": 172688,
+    "Food": "Bread, whole-wheat, commercially prepared"
+  },
+  "wraps": {
+    "FdcId": 167535,
+    "Food": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+    "Proxy": "flour tortillas"
+  },
+  "yogurt": {
+    "FdcId": 170886,
+    "Food": "Yogurt, plain, low fat"
+  },
+  "zucchini": {
+    "FdcId": 169291,
+    "Food": "Squash, summer, zucchini, includes skin, raw"
+  }
+}
